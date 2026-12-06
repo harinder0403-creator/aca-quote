@@ -188,6 +188,7 @@ a{color:var(--blueink)}
   <h2 style="color:#fff">Where we work</h2>
   <p id="areas-p"></p>
   <div class="chips" id="chips"></div>
+  <p id="guides" style="margin-top:18px"></p>
 </div></section>
 
 <style>
@@ -242,6 +243,7 @@ function render(){
   document.getElementById('st').innerHTML=live.map(k=>'<option value="'+k+'"'+(k===st?' selected':'')+'>'+esc(STATES[k].name)+'</option>').join('');
   document.getElementById('chips').innerHTML=live.map(k=>'<a href="#'+k+'"'+(k===st?' aria-current="true"':'')+'>'+esc(STATES[k].name)+'</a>').join('');
   document.getElementById('areas-p').textContent='We act for buyers and sellers in '+S.places+'. Everything is done electronically, so you never need to visit an office.';
+  document.getElementById('guides').innerHTML=st==='wa'?'<b style="color:#fff">WA guides:</b> '+[['buying-property','Buying in WA'],['selling-property','Selling in WA'],['property-transfer','Family and spouse transfers'],['separation-property-transfer','Transfers after separation']].map(([u,t])=>'<a style="color:#fff;font-weight:600;margin-right:14px" href="/wa/'+u+'/">'+t+'</a>').join(''):'';
   renderInc();renderFaq();
 }
 const INC={
