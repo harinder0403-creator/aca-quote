@@ -28,7 +28,7 @@ a{color:var(--blueink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-65LL10J3DF"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-65LL10J3DF',{page_title:'WA selling guide'});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-65LL10J3DF',{page_title:'WA selling guide'});gtag('config','AW-18615893100');</script>
 </head>
 <body>
 
@@ -201,7 +201,7 @@ document.getElementById('qf').addEventListener('submit',e=>{
   const src=['utm_source','utm_medium','utm_campaign','utm_term','gclid','fbclid'].map(k=>qs.get(k)?k+'='+qs.get(k):'').filter(Boolean).join('&');
   const body=new URLSearchParams({job:'selling',name:nm,phone:ph,email:em,suburb:f.suburb.value.trim(),state:'wa',message:'[WA sale] '+f.message.value.trim(),website:f.website.value,page:location.href.slice(0,300),source:src});
   fetch(LEAD_URL,{method:'POST',mode:'no-cors',body:body}).catch(()=>{});
-  try{gtag('event','generate_lead',{job_type:'selling_wa',state:'wa'})}catch(x){}
+  try{gtag('event','generate_lead',{job_type:'selling_wa',state:'wa'});gtag('event','conversion',{send_to:'AW-18615893100/Af_OCIPz7sUdEOz436xF'})}catch(x){}
   document.getElementById('formbox').innerHTML='<div class="done"><h2>Thank you, '+esc(nm.split(' ')[0])+'.</h2><p>Your quote is on its way to '+esc(em)+'. We reply within 30 minutes during business hours.</p><p>Need us sooner? Call <b>0485 577 506</b>.</p></div>';
 });
 }
