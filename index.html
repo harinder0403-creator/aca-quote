@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Perth and WA Settlement Agent | Fixed-Fee Conveyancing Quote</title>
-<meta property="og:type" content="website"><meta property="og:url" content="https://allconveyancingaustralia.com/"><meta property="og:title" content="Perth and WA Settlement Agent | Fixed-Fee Conveyancing Quote"><meta property="og:description" content="Licensed settlement agents for Perth and Western Australia. Free contract review before you sign, $880 fixed fee for buying, selling and property transfers."><meta property="og:image" content="https://allconveyancingaustralia.com/img/og.png"><meta property="og:image:width" content="600"><meta property="og:image:height" content="315"><meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Licensed settlement agents for Perth and Western Australia. Free contract review before you sign, $880 fixed fee for buying, selling and property transfers."><link rel="canonical" href="https://allconveyancingaustralia.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://allconveyancingaustralia.com/"><meta property="og:title" content="Perth and WA Settlement Agent | Fixed-Fee Conveyancing Quote"><meta property="og:description" content="Licensed settlement agents for Perth and Western Australia. Free contract summary before you sign, $880 fixed fee for buying, selling and property transfers."><meta property="og:image" content="https://allconveyancingaustralia.com/img/og.png"><meta property="og:image:width" content="600"><meta property="og:image:height" content="315"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Licensed settlement agents for Perth and Western Australia. Free contract summary before you sign, $880 fixed fee for buying, selling and property transfers."><link rel="canonical" href="https://allconveyancingaustralia.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -84,7 +84,7 @@ a{color:var(--blueink)}
 <section class="band hero" id="top"><div class="wrap">
   <div>
     <span class="kicker" id="kick">Licensed settlement agents · Western Australia</span>
-    <h1 id="h1">Free contract review before you sign. Fixed-fee conveyancing from start to settlement.</h1>
+    <h1 id="h1">Free contract summary before you sign. Fixed-fee conveyancing from start to settlement.</h1>
     <p class="lead" id="lead">Send us the contract and we will tell you, in plain English, what you are agreeing to. Then we look after everything through to settlement for one fixed fee.</p>
     <ul class="ticks" id="ticks"></ul>
     <div class="price"><b>$880</b><span>+ disbursements. Buyers pay nothing if the purchase does not go ahead.</span></div>
@@ -126,7 +126,7 @@ a{color:var(--blueink)}
 <section class="band proof" style="padding-block:26px"><div class="wrap">
   <div class="pf"><b>5.0 ★</b><span>from 41 Google reviews</span></div>
   <div class="pf"><b>$880</b><span>fixed professional fee</span></div>
-  <div class="pf"><b>Free</b><span>contract review before you sign</span></div>
+  <div class="pf"><b>Free</b><span>contract summary before you sign</span></div>
   <div class="pf"><b>WA</b><span>licensed settlement agents</span></div>
 </div></section>
 
@@ -140,7 +140,7 @@ a{color:var(--blueink)}
 <section class="band"><div class="wrap">
   <h2>How it works</h2>
   <div class="steps">
-    <div class="step"><h3>Send us the contract</h3><p id="s1">Email or upload the contract before you sign. We review it for free and point out anything that needs attention.</p></div>
+    <div class="step"><h3>Send us the contract</h3><p id="s1">Email or upload the contract before you sign. We summarise it for free and point out anything that needs attention.</p></div>
     <div class="step"><h3>We take care of it</h3><p>Transfer duty, Landgate searches, the bank and the other side's settlement agent. You get an update at every step.</p></div>
     <div class="step"><h3>You settle on time</h3><p>We settle electronically and let you know the moment the keys are yours.</p></div>
   </div>
@@ -175,7 +175,7 @@ a{color:var(--blueink)}
     <div class="rev"><span class="stars">★★★★★</span><p>“The entire team is always extremely helpful, and I have bought a house through them for the second time.”</p><b>Mandeep Gill, Google review</b></div>
     <div class="rev"><span class="stars">★★★★★</span><p>“They are the most friendliest people I’ve ever dealt with. Any time you ring them, they’re so happy to talk to you.”</p><b>Peter Mac, Google review</b></div>
   </div>
-  <p style="margin-top:18px"><a href="https://share.google/fElBF0mAGEjWIoDND">Read all our Google reviews</a></p>
+  
 </div></section>
 
 <style>
@@ -232,15 +232,15 @@ let job='buying';
 function render(){
   const where=suburb?suburb:'Perth and WA';
   document.getElementById('kick').textContent='Licensed settlement agents · '+(suburb?suburb+', WA':'Western Australia');
-  document.getElementById('h1').textContent='Free contract review before you sign. Fixed-fee settlements in '+where+'.';
+  document.getElementById('h1').textContent='Free contract summary before you sign. Fixed-fee settlements in '+where+'.';
   document.getElementById('lead').textContent='Send us the Offer and Acceptance before you sign and we will tell you, in plain English, what you are agreeing to. Then we look after everything through to settlement for one fixed fee.';
-  document.getElementById('s1').textContent='Send us the Offer and Acceptance before you sign. We review it for free and point out anything that needs attention.';
-  document.getElementById('ticks').innerHTML=['Free review of the Offer and Acceptance before you sign','One fixed fee, no surprises','Transfer duty and first home buyer concessions worked out for you','Electronic settlement on time, lodged with Landgate'].map(t=>'<li>'+tick+'<span>'+esc(t)+'</span></li>').join('');
+  document.getElementById('s1').textContent='Send us the Offer and Acceptance before you sign. We summarise it for free and point out anything that needs attention.';
+  document.getElementById('ticks').innerHTML=['Free summary of the Offer and Acceptance before you sign','One fixed fee, no surprises','Transfer duty and first home buyer concessions worked out for you','Electronic settlement on time, lodged with Landgate'].map(t=>'<li>'+tick+'<span>'+esc(t)+'</span></li>').join('');
   document.getElementById('areas-p').textContent='We act for buyers, sellers and families in '+S.places+'. Everything is done electronically, so you never need to visit an office.';
   renderInc();renderFaq();
 }
 const INC={
-  buying:S=>['Free review and plain-English summary of the Offer and Acceptance before you sign','Landgate title and plan searches, plus council, water and strata enquiries','Finance, building and pest inspection dates tracked so you do not miss a deadline','Transfer duty calculated, including first home buyer concessions','Transfer lodged with Landgate and settlement managed with your bank','No professional fee if your purchase does not go ahead'],
+  buying:S=>['Free plain-English summary of the Offer and Acceptance before you sign','Landgate title and plan searches, plus council, water and strata enquiries','Finance, building and pest inspection dates tracked so you do not miss a deadline','Transfer duty calculated, including first home buyer concessions','Transfer lodged with Landgate and settlement managed with your bank','No professional fee if your purchase does not go ahead'],
   selling:S=>['Your Offer and Acceptance checked before you sign','Strata disclosure and settlement documents prepared','Smoke alarm and RCD requirements explained before settlement','Discharge of your mortgage arranged with your bank','Rates, water and strata adjustments worked out','Electronic settlement managed, with updates at every step'],
   transfer:S=>['Transfer of Land prepared for signing','Transfer duty worked out, including spouse, estate and separation exemptions','Family court orders and financial agreements checked','Transfer lodged with Landgate','Your bank dealt with where there is a mortgage','Separation and family transfers handled with care']
 };
@@ -249,7 +249,7 @@ function renderInc(){
   document.getElementById('incl').innerHTML=INC[job](S).map(t=>'<li>'+tick+'<span>'+esc(t)+'</span></li>').join('');
 }
 function renderFaq(){
-  const F=[['Is the contract review really free?','Yes. Send us the Offer and Acceptance before you sign and we will explain the key terms, special conditions and dates. It is free even if you decide not to buy.'],
+  const F=[['Is the contract summary really free?','Yes. Send us the Offer and Acceptance before you sign and we will explain the key terms, special conditions and dates. It is free even if you decide not to buy.'],
     ['Is there a cooling-off period in WA?','Generally no. Once an Offer and Acceptance is signed by both sides it is binding, subject only to its conditions such as finance or inspections. That is why we check it before you sign.'],
     ['What does the $880 cover?','Our professional fee for a standard residential purchase, sale or transfer in WA. Disbursements such as Landgate searches and enquiries are charged at cost, and we tell you what they are up front.'],
     ['When do I pay?','For purchases, our professional fee is paid at settlement, and there is no professional fee if your purchase does not proceed.'],
