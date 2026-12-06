@@ -201,7 +201,7 @@ a{color:var(--blueink)}
 const LEAD_URL='https://script.google.com/macros/s/AKfycbx6uuTPSlvl70Q6lgb5kTYR5yt3dkTu3K-fSrHgIoOXv_KEsrAzZNqWVGoNV2TZG3lf7Q/exec';
 const tick='<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#6db24f"/><path d="M5.5 10.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('ticks').innerHTML=['Free review of your offer and acceptance before you sign','One fixed fee, no surprises','Transfer duty and first home buyer concessions handled','Electronic settlement on time'].map(t=>'<li>'+tick+'<span>'+esc(t)+'</span></li>').join('');
+document.getElementById('ticks').innerHTML=['Free summary of your Offer and Acceptance before you sign','One fixed fee, no surprises','Transfer duty and first home buyer concessions handled','Electronic settlement on time'].map(t=>'<li>'+tick+'<span>'+esc(t)+'</span></li>').join('');
 const qs=new URLSearchParams(location.search);
 document.getElementById('qf').addEventListener('submit',e=>{
   e.preventDefault();
