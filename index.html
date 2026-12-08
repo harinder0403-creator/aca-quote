@@ -131,6 +131,23 @@ a{color:var(--blueink)}
 </div></section>
 
 <style>
+.trust .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.trust .card{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
+.trust .card h3{font-size:19px;margin-bottom:8px}.trust .card p{margin:0;color:var(--mute)}
+.trust .lic{margin-top:18px;font-size:15px;color:var(--mute)}
+@media(max-width:860px){.trust .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band trust" id="licence"><div class="wrap">
+  <h2>Licensed, and your money is protected</h2>
+  <div class="grid">
+    <div class="card"><h3>Licensed settlement agent</h3><p>All Conveyancing Australia is run by Satvinder Kaur Mondair, a licensed conveyancer registered to act as a settlement agent in Western Australia under Automatic Mutual Recognition, licence 002326L.</p></div>
+    <div class="card"><h3>Money goes bank to bank</h3><p>Your settlement is done electronically through PEXA. The purchase money moves directly between the banks on settlement day, and we never ask you to send settlement funds to a personal account.</p></div>
+    <div class="card"><h3>Trust account kept separate</h3><p>Any money we hold for you goes into a trust account kept separate from our own business money, as WA settlement agent law requires. We will never change our bank details by email, so call us on 0485 577 506 before paying anything.</p></div>
+  </div>
+  <p class="lic">Satvinder Kaur Mondair T/as All Conveyancing Australia · ABN 32 376 641 810 · Licence 002326L</p>
+</div></section>
+
+<style>
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
 .step{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--card)}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font:700 18px Poppins,sans-serif;margin-bottom:12px}
@@ -195,6 +212,7 @@ a{color:var(--blueink)}
     <a href="/wa/property-transfer/">Family and spouse transfers</a>
     <a href="/wa/separation-property-transfer/">Transfers after separation</a>
     <a href="/wa/settlement-fees/">Who pays settlement fees in WA</a>
+    <a href="/wa/first-home-buyer-transfer-duty/">First home buyer duty in WA</a>
   </div>
 </div></section>
 
